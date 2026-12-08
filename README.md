@@ -57,6 +57,42 @@ Each section integrates:
 
 ---
 
+---
+
+## Site Structure & Technology
+
+The application uses a structured front-end architecture to organize course materials into clear, interactive, and visually accessible learning sections.
+
+### Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic content structure and learning sections |
+| CSS3 | Responsive layouts, visual hierarchy, navigation, and styling |
+| JavaScript (ES6+) | Interactive elements, quiz functionality, and navigation behavior |
+
+### Learning Visualization
+
+The application uses visual organization to make professional English concepts easier to explore and understand.
+
+- **Structured Learning Units** — Organizes the five core course topics into clearly defined sections.
+- **Visual Content Hierarchy** — Uses headings, cards, timelines, and content groupings to improve readability.
+- **Grammar Toolkit** — Presents supplementary grammar concepts with explanations and practical examples.
+- **Interactive Knowledge Check** — Reinforces grammar understanding through questions and immediate feedback.
+- **Responsive Navigation** — Provides accessible navigation between learning sections across different screen sizes.
+
+### Application Architecture
+
+The project follows a simple separation-of-concerns approach:
+
+- **HTML:** Defines the document structure and learning content.
+- **CSS:** Controls presentation, responsive behavior, and visual consistency.
+- **JavaScript:** Handles user interactions and dynamic interface behavior.
+
+This separation makes the application easier to maintain, extend, and develop.
+
+---
+
 ## Project Structure
 ```
 ├── index.html
