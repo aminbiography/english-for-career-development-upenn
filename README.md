@@ -122,7 +122,15 @@ These are supplementary learning resources, not additional official course units
 
 ---
 
-© Mohammad Aminul Islam. All rights reserved.
+## Author
+
+**Mohammad Aminul Islam**
+
+- GitHub: [aminbiography](https://github.com/aminbiography/)
+- Project Repository: [English for Career Development](https://github.com/aminbiography/english-for-career-development-upenn)
 
 ---
+
+#EnglishForCareerDevelopment #ProfessionalEnglish #UniversityOfPennsylvania #UPenn #Coursera #CareerDevelopment #EnglishLanguageLearning #ProfessionalCommunication #WorkplaceEnglish #JobSearchSkills #JobMarketPreparation #ResumeWriting #CoverLetterWriting #NetworkingSkills #InterviewPreparation #CareerReadiness #EnglishGrammar #ProfessionalWriting #CommunicationSkills #GrammarToolkit #InteractiveLearning #HTML5 #CSS3 #JavaScript #FrontendDevelopment #WebDevelopment #EducationalTechnology #AcademicLearning #PersonalNotes #MohammadAminulIslam
+
 
