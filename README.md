@@ -5,7 +5,7 @@
 
 ---
 
-# English for Career Development – University of Pennsylvania
+## **English for Career Development – University of Pennsylvania**
 
 A structured, responsive HTML, CSS, and JavaScript application summarizing the core concepts of the *English for Career Development* course by the University of Pennsylvania, delivered via Coursera.
 
