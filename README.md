@@ -3,7 +3,7 @@
   <img src="https://img.shields.io/static/v1?label=Project&amp;message=Professional%20English&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Project - Professional English">
 </p> 
 
----
+---  
 
 ## **English for Career Development – University of Pennsylvania**
 
