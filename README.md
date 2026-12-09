@@ -11,9 +11,9 @@ A structured, responsive HTML, CSS, and JavaScript application summarizing the c
 
 ---
 
-## Live Demo
+## **Explore the Application:**
 
-**Explore the Application:** [English for Career Development – University of Pennsylvania](https://aminbiography.github.io/english-for-career-development-upenn/)
+**Live Project Website:** [English for Career Development – University of Pennsylvania](https://aminbiography.github.io/english-for-career-development-upenn/)
 
 ---
 
