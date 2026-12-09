@@ -11,6 +11,12 @@ A structured, responsive HTML, CSS, and JavaScript application summarizing the c
 
 ---
 
+## Live Demo
+
+**Explore the Application:** [English for Career Development – University of Pennsylvania](https://aminbiography.github.io/english-for-career-development-upenn/)
+
+---
+
 **View Certificate:** [English for Career Development – University of Pennsylvania](https://www.coursera.org/account/accomplishments/verify/YZ5TUQJUU9W2?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course)                
 
 ![Certificate](https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~YZ5TUQJUU9W2/CERTIFICATE_LANDING_PAGE~YZ5TUQJUU9W2.jpeg)
